@@ -87,7 +87,23 @@ The project was an exercise in treating documentation and configuration as first
 
 ---
 
-### 3. [Unity ROS1 Pick-and-Place](https://github.com/jaewon-orbit/Unity-ROS1-Pick-and-Place-Tutorial)
+### 3. [E-commerce Playwright Test Automation](https://github.com/jaewon-orbit/ecommerce-playwright-test-automation)
+
+A test automation project on Toolshop, a practice web shop. I wrote 62 test cases from the spec and API docs and automated 40 of them with Playwright (28 UI, 12 API). The same tests run against a reference build and a build with intentionally planted defects, in a GitHub Actions matrix on every push.
+
+Automation swept the whole app first. Every failure on the defective build was then classified and reproduced by hand before it counted as a defect. Traces, network requests and small probe scripts narrowed down the causes. Thirty failures turned out to share one routing cause, and a form that the test could not send but a person could was recorded as a test problem, not a defect. In the end automation found 11 defects, exploratory testing found 25 more, and 7 bug reports were filed, 2 of them Critical.
+
+A failing test is a question, not an answer.
+
+`Playwright` `TypeScript` `API Testing` `GitHub Actions` `Docker`
+
+<a href="https://github.com/jaewon-orbit/ecommerce-playwright-test-automation">
+  <img src="https://raw.githubusercontent.com/jaewon-orbit/ecommerce-playwright-test-automation/main/docs/images/with-bugs-tc009-trace.png" width="240" alt="Playwright trace of a price sort defect on the defective build" />
+</a>
+
+---
+
+### 4. [Unity ROS1 Pick-and-Place](https://github.com/jaewon-orbit/Unity-ROS1-Pick-and-Place-Tutorial)
 
 A hands-on implementation of Unity Robotics Hub's pick-and-place tutorial. I set up ROS1 Noetic in Docker and connected it to Unity over TCP to run a simulated robot arm. The focus was understanding the ROS–Unity interface and keeping the ROS environment consistent.
 
@@ -100,7 +116,7 @@ A hands-on implementation of Unity Robotics Hub's pick-and-place tutorial. I set
 
 ---
 
-### 4. [Docking Scene](https://github.com/jaewon-orbit/Docking-Scene)
+### 5. [Docking Scene](https://github.com/jaewon-orbit/Docking-Scene)
 
 A Unity visualization developed for a university research project on recovering a fixed-wing UAV using a moving ground vehicle. I created the approach and docking sequence with target points, trigger events, and camera control. The video helped participating institutions and stakeholders grasp the overall concept as the project got underway.
 
@@ -113,7 +129,7 @@ A Unity visualization developed for a university research project on recovering 
 
 ---
 
-### 5. [Synthetic Dataset Generation](https://github.com/jaewon-orbit/Synthetic-Dataset-Generation)
+### 6. [Synthetic Dataset Generation](https://github.com/jaewon-orbit/Synthetic-Dataset-Generation)
 
 A Unity image-generation script built to help a friend collect training data for an object-rotation estimation project. It reads yaw, pitch, and roll values from a CSV, rotates a 3D object, and captures a 512×512 image for each pose. This let me generate many views automatically and publish the dataset on Hugging Face.
 
@@ -126,7 +142,7 @@ A Unity image-generation script built to help a friend collect training data for
 
 ---
 
-### 6. [Humanoid Skeleton Annotation Check](https://github.com/jaewon-orbit/humanoid-skeleton-annotation-check)
+### 7. [Humanoid Skeleton Annotation Check](https://github.com/jaewon-orbit/humanoid-skeleton-annotation-check)
 
 At an XR lab in December 2022, I annotated approximately 5,000 frames of upper-body skeleton keypoints (10 joints) for a humanoid robot, recorded from three camera views. To check the labels, I wrote a Colab notebook that parses the exported JSON, matches each annotation to its video frame, and draws the joints and bones back onto the image with OpenCV.
 
