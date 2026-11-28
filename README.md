@@ -93,7 +93,7 @@ A test automation project on Toolshop, a practice web shop. I wrote 62 test case
 
 Automation swept the whole app first. Every failure on the defective build was then classified and reproduced by hand before it counted as a defect. Traces, network requests and small probe scripts narrowed down the causes. Thirty failures turned out to share one routing cause, and a form that the test could not send but a person could was recorded as a test problem, not a defect. In the end automation found 11 defects, exploratory testing found 25 more, and 7 bug reports were filed, 2 of them Critical.
 
-A failing test is a question, not an answer.
+The project taught me that a failing test is a question, not an answer, and that a defect counts only after it is reproduced and its cause is understood.
 
 `Playwright` `TypeScript` `API Testing` `GitHub Actions` `Docker`
 
