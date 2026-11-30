@@ -82,7 +82,7 @@ The project was an exercise in treating documentation and configuration as first
 `ROS 2` `Python` `pytest` `JSON Schema` `Traceability`
 
 <a href="https://github.com/jaewon-orbit/lidar-driver-test-design">
-  <img src="https://raw.githubusercontent.com/jaewon-orbit/lidar-driver-test-design/main/docs/figures/fov_top_view.png" width="240" alt="FoV settings applied to a replayed XT32 recording" />
+  <img src="https://raw.githubusercontent.com/jaewon-orbit/jaewon-orbit/main/assets/lidar-xt32-fov-rviz.png" width="240" alt="FoV cases on a replayed XT32 recording in RViz2" />
 </a>
 
 ---
