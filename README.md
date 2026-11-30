@@ -69,7 +69,7 @@ The first version needed a connected PC. That felt excessive for switching a lam
 
 ---
 
-### 2. [LiDAR Driver Test Design](https://github.com/jaewon-orbit/lidar-driver-test-design)
+### 2. [LiDAR XT32 Parameter Verification](https://github.com/jaewon-orbit/lidar-xt32-param-verification)
 
 A requirements gap analysis and test design project for the Hesai Pandar XT32 driver in [tier4/nebula](https://github.com/tier4/nebula).
 
@@ -81,7 +81,7 @@ The project was an exercise in treating documentation and configuration as first
 
 `ROS 2` `Python` `pytest` `JSON Schema` `Traceability`
 
-<a href="https://github.com/jaewon-orbit/lidar-driver-test-design">
+<a href="https://github.com/jaewon-orbit/lidar-xt32-param-verification">
   <img src="https://raw.githubusercontent.com/jaewon-orbit/jaewon-orbit/main/assets/lidar-xt32-fov-rviz.png" width="240" alt="FoV cases on a replayed XT32 recording in RViz2" />
 </a>
 
